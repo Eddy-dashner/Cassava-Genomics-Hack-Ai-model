@@ -2,6 +2,8 @@ from flask import Flask, render_template, request
 import numpy as np
 from tensorflow.keras.models import load_model
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 model_path = 'model/trained_model.keras'
 model = load_model(model_path)
